@@ -1,4 +1,4 @@
-Nazile Sefterova
+# Sirketin DevOps aletleri
 fayl_info.sh
 yoxla.sh
 haqqimda.sh
